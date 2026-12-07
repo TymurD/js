@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Title</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="card">
+            <p>Community</p>
+            <h1>Create an account</h1>
+            <p class="subtitle">Join our team</p>
+            <form id="register-form" novalidate>
+                <div class="field">
+                    <label>Username</label>
+                    <input id="username" type="text" name="username" placeholder="For example, Ivan">
+                    <small id="username-error" class="error"></small>
+                </div>
+                <div class="field">
+                    <label>Email</label>
+                    <input id="email" type="text" name="username" placeholder="example@gmail.com">
+                    <small id="email-error" class="error"></small>
+                </div>
+                <div class="field">
+                    <label>Password</label>
+                    <div class="password-row">
+                        <input id="password" name="password" type="password" required placeholder="At least 8 symbols">
+                        <button id="toggle-button" class="toggle" type="button">👁️</button>
+                    </div>
+                    <small id="password-error" class="error"></small>
+                    <div class="strength-track"><div id="strength-bar"></div></div>
+                    <small id="strength-text">Password strength</small>
+                </div>
+                <div class="field">
+                    <label>Repeat your password</label>
+                    <input id="confirm-password" type="password" name="confirm-password" required placeholder="Enter your password again">
+                    <small id="confirm-error" class="error"></small>
+                </div>
+
+                <div class="field">
+                    <label class="terms"><input id="terms" type="checkbox">I accept data collection</label>
+                    <small id="terms-error" class="error"></small>
+                </div>
+
+                <button type="submit" class="submit">Register</button>
+                <p id="result"></p>
+            </form>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
